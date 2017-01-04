@@ -1,6 +1,6 @@
 Issues:
 
-Date| Issue Desc| Resolution Status | Developer
+Date| Issue Desc| Status | Developer
 ----|------|----|----
 3 Jan 2016  | Need to validate if DB folder gets deleted after un installation  | Open |
 3 Jan 2016  | use style and theme from one central file/location, to get better and unified UI  | Open |

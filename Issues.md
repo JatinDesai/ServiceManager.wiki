@@ -1,3 +1,8 @@
+dog | bird | cat
+----|------|----
+foo | foo  | foo
+bar | bar  | bar
+baz | baz  | baz
 Open Issues:
 -------------
 3 Jan 2016

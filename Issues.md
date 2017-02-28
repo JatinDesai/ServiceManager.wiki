@@ -10,5 +10,6 @@ Date| Issue Desc| Status | Developer
 25 Feb 2017  | Stop Folder creation on export if already exist  | open| Jatin
 25 Feb 2017  | Need to stop/manage intents  | open| Jatin
 25 Feb 2017  | Save proper file id in db | open| Jatin
+28 Feb 2017  | Update Title in Update Customer activity | open| 
 
 
